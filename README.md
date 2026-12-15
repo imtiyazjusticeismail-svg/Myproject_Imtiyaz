@@ -1,2 +1,2 @@
-﻿
-Repository bari dari local pc 
+Repositori baru dari PC local
+belajar reset an revert bolo
